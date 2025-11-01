@@ -1,0 +1,19 @@
+{
+  "name": "auditoiso-backend-v3",
+  "version": "3.0.0",
+  "description": "AuditoIso Backend con MongoDB Atlas persistente",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "mongoose": "^7.6.3",
+    "cors": "^2.8.5",
+    "jsonwebtoken": "^9.0.2",
+    "bcryptjs": "^2.4.3",
+    "pdfkit": "^0.13.0",
+    "body-parser": "^1.20.2",
+    "dotenv": "^16.3.1"
+  }
+}
